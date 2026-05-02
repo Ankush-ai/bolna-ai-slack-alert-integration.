@@ -23,7 +23,7 @@ Sends a rich Slack alert whenever a Bolna Voice AI call ends, containing:
                           [POST to Slack Incoming Webhook URL]
                                        │
                                        ▼
-                             [Slack Channel Alert 🔔]
+                             [Slack Channel Alert ]
 ```
 
 The key is the `webhook_url` field on the Bolna agent. Once set, Bolna automatically POSTs the full execution object to that URL every time a call ends — no polling required.
@@ -100,7 +100,7 @@ npm run dev
 
 You should see:
 ```
-🚀 Bolna-Slack integration server running on port 3000
+ Bolna-Slack integration server running on port 3000
    Webhook endpoint: POST http://localhost:3000/webhook/bolna
    Health check:     GET  http://localhost:3000/health
 ```
@@ -116,10 +116,10 @@ npm run register-webhook
 
 Expected output:
 ```
-🔗 Registering webhook for agent: d311e737-70e6-4075-bef6-c0ef3a7026b4
+ Registering webhook for agent: d311e737-70e6-4075-bef6-c0ef3a7026b4
    Webhook URL: https://abc123.ngrok-free.app/webhook/bolna
 
-✅ Webhook registered successfully!
+ Webhook registered successfully!
 ```
 
 ### Step 7 — Test Without a Real Call
@@ -140,7 +140,7 @@ npm run make-call +919876543210
 npm run make-call
 ```
 
-When the call ends, the Slack alert will fire automatically. 🎉
+When the call ends, the Slack alert will fire automatically. 
 
 ---
 
@@ -156,14 +156,14 @@ When the call ends, the Slack alert will fire automatically. 🎉
 ## Slack Alert Preview
 
 The alert shows:
-- ✅ Status header with emoji
+-  Status header 
 - Call ID and Agent ID
 - Duration (formatted + raw seconds)
 - Timestamp
 - From/To phone numbers
 - Call type and hangup reason
 - Full transcript in a code block
-- 🎧 "Listen to Recording" button (if recording URL present)
+-  "Listen to Recording" button (if recording URL present)
 
 ---
 
@@ -189,7 +189,7 @@ For production, deploy to any Node.js host (Railway, Render, Fly.io, EC2, etc.) 
 ## Troubleshooting
 
 **No Slack alert received?**
-- Check the server logs for `📥 Bolna webhook received`
+- Check the server logs for ` Bolna webhook received`
 - Verify `SLACK_WEBHOOK_URL` is correct and not expired
 - Run `npm run test-slack` to isolate if the issue is Bolna→server or server→Slack
 
